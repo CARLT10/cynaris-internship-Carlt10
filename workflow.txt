@@ -1,0 +1,6 @@
+1. git checkout -b feat/cynaris-[task]-[your-name] # create branch
+2. # make changes
+3. git add . # stage changes
+4. git commit -m "feat(scope): what you did" # commit
+5. git push origin feat/cynaris-[task]-[your-name] # push
+6. # raise Pull Request on GitHub
