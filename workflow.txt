@@ -4,3 +4,16 @@
 4. git commit -m "feat(scope): what you did" # commit
 5. git push origin feat/cynaris-[task]-[your-name] # push
 6. # raise Pull Request on GitHub
+
+
+Python Standards (AI/ML & Data Analyst Interns)
+
+Follow PEP 8 — use black formatter before every commit
+Type hints on all function signatures: def process(df: pd.DataFrame) -> dict:
+Use pathlib.Path for file paths — never hardcode paths
+All notebooks must have: title cell, imports cell, clear section headers, output verified
+No hardcoded dataset paths — use config.py or .env
+Virtual environment: python -m venv venv. Always include requirements.txt
+# Project structure (Python) project/ ├── data/ # raw and processed data ├── notebooks/ # Jupyter notebooks (exploration only) ├── src/ # production code │ ├── __init__.py │ ├── config.py # all configuration │ └── utils.py # shared utilities ├── tests/ # unit tests ├── requirements.txt └── README.md
+
+git status
